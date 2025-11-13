@@ -1,10 +1,10 @@
 package ru.netologie.NoSQL.model;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
+import jakarta.validation.constraints.*;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-import javax.validation.constraints.*;
 
 @Document(collection = "users")
 public class User {
